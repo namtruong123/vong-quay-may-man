@@ -1,8 +1,6 @@
 <!DOCTYPE html>
 <html>
 
-
-<!-- Mirrored from quayso.vn/vongquay.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 Aug 2025 09:12:14 GMT -->
 <head>
     <title>Vòng quay may mắn</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,18 +10,8 @@
 
 
     <link rel="stylesheet" href="/plugins/vqmm_v1/main.css" type="text/css" />
-    <!--<script type="text/javascript" src="plugins/vqmm_v1/Winwheel.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/latest/TweenMax.min.js"></script>-->
-
-<script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
-    <!--<script type="text/javascript" src="jquery-ui.min.js"></script>-->
-    <!--<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />-->
-
-    <!--<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>-->
-
-
-    <!--<link href="font-awesome.min.css" rel="stylesheet" />-->
-    
+    <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+   
 
     <!-- bootstrap css file link -->
     <link rel="stylesheet" href="/assets/css/bootstrap.min2048.css?v=1.5">
@@ -33,17 +21,22 @@
     <link rel="stylesheet" href="/assets/css/animate.css">
     <!-- lightcase css file link -->
     <link rel="stylesheet" href="/assets/css/lightcase.css">
-    <!-- owl carousel css file link -->
-    <!--<link rel="stylesheet" href="assets/css/owl.carousel.min.css">-->
 
     <link rel="stylesheet" href="/assets/css/style6da2.css?v=2.2">
 
     <link rel="stylesheet" href="/assets/css/responsive.css">
-
-    <!--<link rel='stylesheet' href='sweet-alert.css'>
-    <script src='sweet-alert.min.js'></script>-->
-
     <style>
+        #dvTrungThuong {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 9999;
+            display: none; /* Hiển thị khi trúng thưởng */
+            width: 350px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+            border-radius: 12px;
+        }
         .MyButton1 {
             float: left;
             color: #fff;
@@ -391,69 +384,15 @@
             document.cookie = cname + "=" + encodeURIComponent(cvalue) + ";" + expires + ";path=/";
         }
         function ThietLapVongQuay() {
-            /*var sPhanQuay = "";
-            let vqmm = getCookie("vqmmfree2");
-            if (vqmm != null && vqmm != "") {
-                sPhanQuay = vqmm.replaceAll("~~~~~-----", "\n");
-            }
-
-            var sTieuDe = "";
-            let vqmmtieude = getCookie("vqmmtieude2");
-            if (vqmmtieude != null && vqmmtieude != "") {
-                sTieuDe = vqmmtieude;
-            }
-
-            if (sPhanQuay.trim() == "")
-            {
-                sPhanQuay += "Voucher 100K\n";
-                sPhanQuay += "Chúc bạn may mắn\n";
-                sPhanQuay += "Voucher 50K\n";
-                sPhanQuay += "Voucher 250K\n";
-                sPhanQuay += "Chúc bạn may mắn\n";
-                sPhanQuay += "Voucher 200K\n";
-                sPhanQuay += "Voucher 100K\n";
-                sPhanQuay += "Chúc bạn may mắn\n";
-                sPhanQuay += "Voucher 250K\n";
-                sPhanQuay += "Chúc bạn may mắn\n";
-            }
-            if (sTieuDe == "") {
-                sTieuDe = "TẠO VÒNG QUAY MAY MẮN MIỄN PHÍ VÀ CHUYÊN NGHIỆP";
-            }
-
-            if (sTieuDe.length == 1 && sPhanQuay.split("\n").length == 2)
-            {
-                sPhanQuay += "Voucher 100K\n";
-                sPhanQuay += "Chúc bạn may mắn\n";
-                sPhanQuay += "Voucher 50K\n";
-                sPhanQuay += "Voucher 250K\n";
-                sPhanQuay += "Chúc bạn may mắn\n";
-                sPhanQuay += "Voucher 200K\n";
-                sPhanQuay += "Voucher 100K\n";
-                sPhanQuay += "Chúc bạn may mắn\n";
-                sPhanQuay += "Voucher 250K\n";
-                sPhanQuay += "Chúc bạn may mắn\n";
-                sTieuDe = "TẠO VÒNG QUAY MAY MẮN MIỄN PHÍ VÀ CHUYÊN NGHIỆP";
-            }*/
-
             var sPhanQuay = "";
-            var sTieuDe = "";
-            sPhanQuay += "";
-            sPhanQuay += "";
-            sPhanQuay += "";
-            sPhanQuay += "";
-            sPhanQuay += "";
-            sPhanQuay += "";
-            sPhanQuay += "";
-            sPhanQuay += "";
-            sPhanQuay += "";
-            sPhanQuay += "";
-            //sPhanQuay += "Diễm My\n";
-            //sPhanQuay += "Thu Thủy\n";
-            sTieuDe = "";
+            var sTieuDe = "VÒNG QUAY MAY MẮN";
+            sPhanQuay += "Tặng gói thiết kế nội thất miễn phí\n";
+            sPhanQuay += "Tặng chậu cây\n";
+            sPhanQuay += "Voucher giảm giá 10%\n";
+            sPhanQuay += "Tặng bộ quà tặng đặc biệt\n";
+            sPhanQuay += "Chúc bạn may mắn\n";
 
             $('#txtPhanQuay').val(sPhanQuay);
-
-            //var sTieuDe = "VÒNG QUAY MAY MẮN";
             $('#txtTieuDe').val(sTieuDe);
 
             LoadVongQuay();
@@ -645,7 +584,8 @@
 
         function DatLai()
         {
-            $("#txtPhanQuay").val("");
+            setCookie("PhanQuay", "", -1); // Xóa cookie cũ
+            ThietLapVongQuay();
         }
     </script>
     <script async src="../pagead2.googlesyndication.com/pagead/js/fac7f.txt?client=ca-pub-1206708643224072"
@@ -752,17 +692,6 @@
                                      data-full-width-responsive="true"></ins>
                             </div>
                         </div>
-
-                       
-                        
-                       
-
-
-                            
-
-
-                            
-
                             <div class="form-popup" id="dvTrungThuong">
                                 <!--<div class="form-container" style="padding: 0px; padding-bottom: 20px; background-image: url(img/winner.jpg); background-size: cover;">-->
                                 <div class="form-container" style="padding: 0px; padding-bottom: 20px; background: #fdfce9;">
@@ -783,31 +712,17 @@
                                 // Create new wheel object specifying the parameters at creation time.
 
 
-                                function CapNhatVongQuay() {
-
-                                    var clButton = document.getElementById("cl");
-
-                                    // Gọi sự kiện click của nút "cl"
-                                    clButton.click();
-                                    LoadVongQuay();
-                                    setCookie("PhanQuay", $('#txtPhanQuay').val().replaceAll("\n","~"), 30);
-                                    //alert($('#txtPhanQuay').val().replaceAll("\n","~"));
-
-                                    //var sPhanQuay = $('#txtPhanQuay').val().replace("\N", "\n");
-                                    //var arrPhanQuay = sPhanQuay.split('\n');
-                                    //var sPhanQuay1 = "";
-                                    //for (var i = 0; i < arrPhanQuay.length; i++) {
-                                    //    //alert(arrPhanQuay[i].trim());
-                                    //    if (arrPhanQuay[i].trim() != "") {
-                                    //        sPhanQuay1 += arrPhanQuay[i].trim() + "~~~~~-----";
-                                    //    }
-                                    //}
-                                    //sPhanQuay1 += "END";
-                                    //alert($('#txtPhanQuay').val().replaceAll("\n", "-"));
-                                    //setCookie("vqmmfree2", $('#txtPhanQuay').val().replaceAll("\n", "~~~~~-----"), 30);
-
+                               function CapNhatVongQuay() {
+                                    var password = prompt("Vui lòng nhập mật khẩu để cập nhật vòng quay:");
+                                    if (password === "123456") { // Thay "123456" bằng mật khẩu bạn muốn
+                                        var clButton = document.getElementById("cl");
+                                        clButton.click();
+                                        LoadVongQuay();
+                                        setCookie("PhanQuay", $('#txtPhanQuay').val().replaceAll("\n","~"), 30);
+                                    } else if (password !== null) {
+                                        alert("Mật khẩu không đúng!");
+                                    }
                                 }
-
 
                                 let audio = new Audio('/Plugins/VQMM_V1/QuaySo1.m4a')
                                 function soundOn(){
@@ -941,13 +856,14 @@
 
         </main>
     </div>
-
+    
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.2/underscore-min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.20.3/TweenMax.min.js"></script>
 
     </script>
     <script src="Plugins/Congrats/script.js"></script>
-</body>
 
-<!-- Mirrored from quayso.vn/vongquay.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 Aug 2025 09:12:24 GMT -->
+    
+</body>
 </html>
